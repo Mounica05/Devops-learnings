@@ -1,2 +1,1 @@
-# Devops-learnings
-Devops A-Z
+# My DevOps Learning
